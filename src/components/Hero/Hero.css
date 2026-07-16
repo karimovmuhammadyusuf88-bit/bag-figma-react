@@ -1,0 +1,51 @@
+.hero {
+  width: 100%;
+  padding: 70px 0;
+  background: #2E2E2E;
+}
+
+.hero-container {
+  width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-left {
+  width: 45%;
+}
+
+.hero-left h1 {
+  font-size: 64px;
+  line-height: 80px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+.hero-left p:first-child{
+    color: #f57c00;
+}
+.hero-left p {
+  font-size: 18px;
+  line-height: 30px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.hero-left button {
+  padding: 15px 35px;
+  background: #f57c00;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.hero-right {
+  width: 50%;
+}
+
+.hero-right img {
+  width: 100%;
+  display: block;
+}

@@ -1,0 +1,122 @@
+.promo {
+  width: 100%;
+  padding: 80px 0;
+}
+
+.promo .container {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+.promo-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.promo-image {
+  position: relative;
+  flex: 1;
+}
+
+.promo-image img {
+  width: 100%;
+  display: block;
+}
+
+.discount {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #ff7a00;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  line-height: 1;
+}
+
+.discount span {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.discount p {
+  font-size: 18px;
+}
+
+.promo-content {
+  flex: 1;
+}
+
+.promo-content h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: #222;
+}
+.promo-content p:first-child{
+    color: #ff7a00;
+}
+.promo-content p {
+  font-size: 18px;
+  line-height: 30px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.promo-content button {
+  padding: 14px 35px;
+  background: #ff7a00;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.promo-content button:hover {
+  background: #e56e00;
+}
+
+@media (max-width:992px){
+
+  .promo .container{
+      width:90%;
+  }
+
+  .promo-container{
+      flex-direction:column;
+      text-align:center;
+  }
+
+}
+
+@media (max-width:576px){
+
+  .promo{
+      padding:50px 0;
+  }
+
+  .promo-content h2{
+      font-size:32px;
+  }
+
+  .promo-content p{
+      font-size:16px;
+  }
+
+  .discount{
+      width:70px;
+      height:70px;
+  }
+
+  .discount span{
+      font-size:24px;
+  }
+
+}

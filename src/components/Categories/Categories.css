@@ -1,0 +1,72 @@
+.categories {
+  padding: 80px 0;
+}
+
+.categories .container {
+  width: 1200px;
+  margin: auto;
+  display: block;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #777;
+  cursor: pointer;
+  padding-bottom: 15px;
+  position: relative;
+  white-space: nowrap;
+}
+
+.tabs button.active {
+  color: #111;
+  font-weight: 700;
+}
+
+.tabs button.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 100%;
+  height: 4px;
+  background: orange;
+  border-radius: 10px;
+}
+
+.line {
+  width: 100%;
+  height: 1px;
+  background: #ddd;
+  margin-bottom: 40px;
+}
+
+.bags {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.bag-card {
+  width: 250px;
+  height: 320px;
+  /* border: 1px solid #ddd; */
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bag-card img {
+  width: 200px;
+  height: auto;
+  object-fit: contain;
+}

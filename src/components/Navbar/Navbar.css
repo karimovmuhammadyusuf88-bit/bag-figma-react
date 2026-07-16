@@ -1,0 +1,37 @@
+.navbar {
+  width: 100%;
+  padding: 20px 0;
+  background: #2E2E2E;
+}
+
+.container {
+  width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo h2 {
+  font-size: 32px;
+  color: aliceblue;
+}
+
+.nav-links {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+}
+
+.shop-btn {
+  padding: 12px 25px;
+  background: #f57c00;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
